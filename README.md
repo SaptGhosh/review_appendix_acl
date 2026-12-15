@@ -1,19 +1,8 @@
 # AI Reviews Are Biased Towards the Appendix
 
-<p align="center">
-  <a href="https://arxiv.org/abs/2611.17811"><img src="https://img.shields.io/badge/arXiv-2611.17811-b31b1b.svg" alt="arXiv"></a>
-  <a href="https://github.com/cincynlp/review_appendix"><img src="https://img.shields.io/badge/GitHub-review__appendix-blue.svg" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/Python-3.10%2B-green.svg" alt="Python">
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License">
-</p>
-
 ---
 
-Official repository for the paper:
-
-> **AI Reviews Are Biased Towards the Appendix**
-> Saptarshi Ghosh, Mohammad Saim, Tianyu Jiang
-> Paper: [arXiv:2611.17811](https://arxiv.org/abs/2611.17811)
+Anonymous repository for ACL submission paper.
 
 ---
 
@@ -185,28 +174,3 @@ python scripts/human_review/weakness_location_result.py <citations_file>.jsonl
 The paper identifiers in each data file correspond to OpenReview submission IDs (ICLR, COLM) and ACL Anthology IDs (ACL, EMNLP), which can be used to retrieve the papers. We generated reviews only to study model behavior and did not share them with authors or use them in any real review process.
 
 ---
-
-## Citation
-
-If you use this data, code, or findings in your research, please cite:
-
-```bibtex
-@article{ghosh2026appendix,
-  title   = {AI Reviews Are Biased Towards the Appendix},
-  author  = {Ghosh, Saptarshi and Saim, Mohammad and Jiang, Tianyu},
-  journal = {arXiv preprint arXiv:2611.17811},
-  year    = {2026}
-}
-```
-
----
-
-## License
-
-This repository is released under the MIT License. See [LICENSE](LICENSE).
-
----
-
-## Contact
-
-For questions about the data, code, or paper, please open a [GitHub Issue](https://github.com/cincynlp/review_appendix/issues).
