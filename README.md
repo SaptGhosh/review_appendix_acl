@@ -2,13 +2,13 @@
 
 ---
 
-Anonymous repository for ACL submission paper.
+Anonymous repository for ACL submission paper. 
 
 ---
 
 ## Overview
 
-Large language models (LLMs) are increasingly used to draft conference-style reviews of research papers. This work studies which parts of a paper these reviews criticize. We investigate a total of 2000 papers from ACL 2026, EMNLP 2026, COLM 2026, and ICLR 2027 using four recent models, map each strength and weakness to the paper section it refers to, and compare the results with human-written ICLR reviews from 2021 to 2024.
+Large language models (LLMs) are increasingly used to draft conference-style reviews of research papers. This work studies which parts of a paper these reviews criticize. We investigate a total of 2000 papers from ACL 2026, EMNLP 2026, COLM 2026, NeurIPS 2026, and ICLR 2027 using four recent models, map each strength and weakness to the paper section it refers to, and compare the results with human-written ICLR reviews from 2021 to 2024.
 
 ### Main Findings
 
