@@ -45,6 +45,7 @@ A separate analysis applies stage 3 to human reviews of ICLR 2021 to 2024 papers
 | ACL 2026 (main) | Camera-ready, accepted | 100 + 100 |
 | EMNLP 2026 (main) | Camera-ready, accepted | 100 + 100 |
 | COLM 2026 | Camera-ready, accepted | 100 + 100 |
+|NeurIPS 2026 | Anonymous submissions | 200 | 
 | ICLR 2027 | Anonymous submissions | 100 + 100 |
 
 ---
